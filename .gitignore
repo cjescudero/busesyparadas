@@ -5,3 +5,26 @@ __pycache__/
 .eggs/
 *.pyc
 .DS_Store
+
+# Credenciales, sesiones y datos locales
+.env.*
+!.env.example
+!.env.sample
+*.session
+*.session-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+*.sqlite3-*
+*.db
+*.db-*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+client_secret*.json
+*.log
+.coverage
+.coverage.*
+*.py[cod]
